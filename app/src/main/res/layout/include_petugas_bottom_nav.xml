@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/surface_container_lowest"
+    android:orientation="vertical">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/border_soft" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp">
+
+        <!-- DASHBOARD -->
+        <LinearLayout
+            android:id="@+id/navPetugasDashboard"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/ivNavPetugasDashboard"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:contentDescription="Dashboard"
+                android:src="@drawable/ic_admin_dashboard"
+                app:tint="@color/primary_container" />
+
+            <TextView
+                android:id="@+id/tvNavPetugasDashboard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:fontFamily="@font/poppins_bold"
+                android:includeFontPadding="false"
+                android:text="Dashboard"
+                android:textColor="@color/primary_container"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+        <!-- MEMBER -->
+        <LinearLayout
+            android:id="@+id/navPetugasMember"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/ivNavPetugasMember"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:contentDescription="Member"
+                android:src="@drawable/ic_petugas_member"
+                app:tint="@color/muted" />
+
+            <TextView
+                android:id="@+id/tvNavPetugasMember"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:fontFamily="@font/poppins_regular"
+                android:includeFontPadding="false"
+                android:text="Member"
+                android:textColor="@color/muted"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+        <!-- TRANSAKSI -->
+        <LinearLayout
+            android:id="@+id/navPetugasTransaksi"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/ivNavPetugasTransaksi"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:contentDescription="Transaksi"
+                android:src="@drawable/ic_petugas_transaksi"
+                app:tint="@color/muted" />
+
+            <TextView
+                android:id="@+id/tvNavPetugasTransaksi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:fontFamily="@font/poppins_regular"
+                android:includeFontPadding="false"
+                android:text="Transaksi"
+                android:textColor="@color/muted"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+        <!-- DENDA -->
+        <LinearLayout
+            android:id="@+id/navPetugasDenda"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            :background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/ivNavPetugasDenda"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:contentDescription="Denda"
+                android:src="@drawable/ic_petugas_denda"
+                app:tint="@color/muted" />
+
+            <TextView
+                android:id="@+id/tvNavPetugasDenda"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:fontFamily="@font/poppins_regular"
+                android:includeFontPadding="false"
+                android:text="Denda"
+                android:textColor="@color/muted"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+        <!-- LAPORAN (IKON STATISTIK) -->
+        <LinearLayout
+            android:id="@+id/navPetugasLaporan"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/ivNavPetugasLaporan"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:contentDescription="Laporan"
+                android:src="@drawable/ic_petugas_laporan"
+                app:tint="@color/muted" />
+
+            <TextView
+                android:id="@+id/tvNavPetugasLaporan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:fontFamily="@font/poppins_regular"
+                android:includeFontPadding="false"
+                android:text="Laporan"
+                android:textColor="@color/muted"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

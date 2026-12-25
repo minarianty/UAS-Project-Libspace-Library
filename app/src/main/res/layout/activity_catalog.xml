@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/surface">
+
+    <!-- ================= HEADER ================= -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:background="@color/surface_container_lowest">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            app:cardBackgroundColor="@color/surface_container_high"
+            app:cardCornerRadius="11dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/border_soft"
+            app:strokeWidth="1dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="4dp"
+                android:src="@drawable/libspace_app_icon"
+                android:scaleType="fitCenter"
+                android:contentDescription="Logo LibSpace"/>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingStart="10dp"
+            android:paddingEnd="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LibSpace"
+                android:textColor="@color/primary_container"
+                android:textSize="16sp"
+                android:fontFamily="@font/poppins_bold"
+                android:includeFontPadding="false"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="Katalog"
+                android:textColor="@color/muted"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins_regular"
+                android:includeFontPadding="false"/>
+
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/btnNotifications"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginEnd="6dp"
+            android:padding="9dp"
+            android:src="@drawable/ic_notification"
+            app:tint="@color/primary_container"
+            android:contentDescription="Notifikasi"
+            android:clickable="true"
+            android:focusable="true"
+            android:visibility="gone"/>
+
+        <TextView
+            android:id="@+id/btnProfile"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:gravity="center"
+            android:text="A"
+            android:contentDescription="Profil"
+            android:textColor="@color/surface_container_lowest"
+            android:textSize="13sp"
+            android:fontFamily="@font/poppins_bold"
+            android:includeFontPadding="false"
+            android:background="@color/primary_container"
+            android:clickable="true"
+            android:focusable="true"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/border_soft"/>
+
+    <!-- ================= SCROLLABLE CONTENT ================= -->
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollCatalog"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="14dp"
+            android:paddingBottom="18dp">
+
+            <!-- ================= TAB ALA KOLEKSI ADMIN (PUTIH AKTIF) ================= -->
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                app:cardBackgroundColor="@color/surface_container_high"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="4dp">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/tabFormatAll"
+                        android:layout_width="0dp"
+                        android:layout_height="38dp"
+                        android:layout_weight="1"
+                        android:text="Semua"
+                        android:textColor="@color/primary_container"
+                        android:textSize="12sp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:textAllCaps="false"
+                        android:letterSpacing="0"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp"
+                        android:stateListAnimator="@null"
+                        app:elevation="0dp"
+                        app:backgroundTint="@color/surface_container_lowest"
+                        app:cornerRadius="9dp"/>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/tabFormatPhysical"
+                        android:layout_width="0dp"
+                        android:layout_height="38dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="2dp"
+                        android:layout_marginEnd="2dp"
+                        android:text="Fisik"
+                        android:textColor="@color/muted"
+                        android:textSize="12sp"
+                        android:fontFamily="@font/poppins_regular"
+                        android:textAllCaps="false"
+                        android:letterSpacing="0"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp"
+                        android:stateListAnimator="@null"
+                        app:elevation="0dp"
+                        app:backgroundTint="@android:color/transparent"
+                        app:cornerRadius="9dp"/>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/tabFormatEbook"
+                        android:layout_width="0dp"
+                        android:layout_height="38dp"
+                        android:layout_weight="1"
+                        android:text="E-book"
+                        android:textColor="@color/muted"
+                        android:textSize="12sp"
+                        android:fontFamily="@font/poppins_regular"
+                        android:textAllCaps="false"
+                        android:letterSpacing="0"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp"
+                        android:stateListAnimator="@null"
+                        app:elevation="0dp"
+                        app:backgroundTint="@android:color/transparent"
+                        app:cornerRadius="9dp"/>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ================= SEARCH BAR ================= -->
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginTop="12dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="@color/surface_container_lowest"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/border_soft"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="8dp">
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:src="@drawable/ic_search"
+                        app:tint="@color/muted"
+                        android:contentDescription="Cari buku"/>
+
+                    <EditText
+                        android:id="@+id/etSearch"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:layout_marginStart="8dp"
+                        android:hint="Cari judul, penulis, atau ISBN..."
+                        android:textSize="12sp"
+                        android:textColor="@color/on_surface"
+                        android:textColorHint="@color/outline"
+                        android:fontFamily="@font/poppins_regular"
+                        android:background="@null"
+                        android:singleLine="true"
+                        android:inputType="text"
+                        android:importantForAutofill="no"
+                        android:imeOptions="actionSearch"/>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnFilter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="32dp"
+                        android:text="Reset"
+                        android:textColor="@color/primary_container"
+                        android:textSize="11sp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:textAllCaps="false"
+                        android:letterSpacing="0"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp"
+                        android:minWidth="0dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:stateListAnimator="@null"
+                        app:elevation="0dp"
+                        app:backgroundTint="@color/surface_container_high"
+                        app:cornerRadius="8dp"/>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ================= FILTER BAR COMPACT (KATEGORI & STATUS) ================= -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:layout_marginTop="10dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCategoryDropdown"
+                    android:layout_width="0dp"
+                    android:layout_height="38dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    android:text="Kategori: Semua  ▾"
+                    android:textColor="@color/on_surface"
+                    android:textSize="11sp"
+                    android:fontFamily="@font/poppins_regular"
+                    android:textAllCaps="false"
+                    android:letterSpacing="0"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:stateListAnimator="@null"
+                    app:elevation="0dp"
+                    app:backgroundTint="@color/surface_container_lowest"
+                    app:strokeColor="@color/border_soft"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="10dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnStatusDropdown"
+                    android:layout_width="0dp"
+                    android:layout_height="38dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="6dp"
+                    android:text="Status: Semua  ▾"
+                    android:textColor="@color/on_surface"
+                    android:textSize="11sp"
+                    android:fontFamily="@font/poppins_regular"
+                    android:textAllCaps="false"
+                    android:letterSpacing="0"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:stateListAnimator="@null"
+                    app:elevation="0dp"
+                    app:backgroundTint="@color/surface_container_lowest"
+                    app:strokeColor="@color/border_soft"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="10dp"/>
+
+            </LinearLayout>
+
+            <!-- HIDDEN CHIP GROUPS (tetap ada agar binding lama tidak error) -->
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupFormat"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone"
+                app:singleSelection="true"
+                app:selectionRequired="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipFormatAll"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="Semua"/>
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipPhysical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Fisik"/>
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipEbook"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="E-book"/>
+            </com.google.android.material.chip.ChipGroup>
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupCategory"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone"
+                app:singleSelection="true"
+                app:selectionRequired="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipAll"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="Semua"/>
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipEducation"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Pendidikan"/>
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipTechnology"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Teknologi"/>
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipFiction"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Fiksi"/>
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipHistory"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sejarah"/>
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipScience"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sains"/>
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipOthers"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Lainnya"/>
+            </com.google.android.material.chip.ChipGroup>
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupStatus"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone"
+                app:singleSelection="true"
+                app:selectionRequired="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipStatusAll"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="Semua"/>
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipAvailable"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tersedia"/>
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipBorrowed"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sedang Dipinjam"/>
+            </com.google.android.material.chip.ChipGroup>
+
+            <!-- ================= SORTING & RESULT COUNT ================= -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingTop="12dp"
+                android:paddingBottom="8dp">
+
+                <TextView
+                    android:id="@+id/tvResultCount"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Menampilkan 8 buku"
+                    android:textColor="@color/muted"
+                    android:textSize="11.5sp"
+                    android:fontFamily="@font/poppins_regular"
+                    android:includeFontPadding="false"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSort"
+                    android:layout_width="wrap_content"
+                    android:layout_height="34dp"
+                    android:text="Terbaru  ▾"
+                    android:textColor="@color/primary_container"
+                    android:textSize="11sp"
+                    android:fontFamily="@font/poppins_bold"
+                    android:textAllCaps="false"
+                    android:letterSpacing="0"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:minWidth="0dp"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:stateListAnimator="@null"
+                    app:elevation="0dp"
+                    app:backgroundTint="@color/surface_container_high"
+                    app:cornerRadius="10dp"/>
+
+            </LinearLayout>
+
+            <!-- ================= BOOK RECYCLERVIEW ================= -->
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvBooks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:paddingBottom="10dp"
+                android:clipToPadding="false"
+                android:overScrollMode="never"
+                android:nestedScrollingEnabled="false"/>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/border_soft"/>
+
+    <!-- ================= SHARED BOTTOM NAVIGATION ================= -->
+
+    <include
+        layout="@layout/include_user_bottom_nav" />
+
+</LinearLayout>

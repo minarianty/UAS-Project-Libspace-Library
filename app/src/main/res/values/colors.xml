@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- LibSpace / Material 3 light palette -->
+    <color name="surface">#FFF9F9FF</color>
+    <color name="surface_dim">#FFCFDAF2</color>
+    <color name="surface_bright">#FFF9F9FF</color>
+    <color name="surface_container_lowest">#FFFFFFFF</color>
+    <color name="surface_container_low">#FFF0F3FF</color>
+    <color name="surface_container">#FFE7EEFF</color>
+    <color name="surface_container_high">#FFDEE8FF</color>
+    <color name="surface_container_highest">#FFD8E3FB</color>
+    <color name="surface_variant">#FFD8E3FB</color>
+    <color name="surface_tint">#FF445D96</color>
+    <color name="inverse_surface">#FF263143</color>
+    <color name="inverse_on_surface">#FFECF1FF</color>
+
+    <color name="primary">#FF243E76</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="primary_container">#FF3D568F</color>
+    <color name="on_primary_container">#FFBBCDFF</color>
+    <color name="inverse_primary">#FFB0C6FF</color>
+    <color name="primary_fixed">#FFD9E2FF</color>
+    <color name="primary_fixed_dim">#FFB0C6FF</color>
+    <color name="on_primary_fixed">#FF001945</color>
+    <color name="on_primary_fixed_variant">#FF2B457D</color>
+
+    <color name="secondary">#FF435E8F</color>
+    <color name="on_secondary">#FFFFFFFF</color>
+    <color name="secondary_container">#FFACC7FF</color>
+    <color name="on_secondary_container">#FF375283</color>
+    <color name="secondary_fixed">#FFD7E2FF</color>
+    <color name="secondary_fixed_dim">#FFACC7FF</color>
+    <color name="on_secondary_fixed">#FF001B3F</color>
+    <color name="on_secondary_fixed_variant">#FF2A4676</color>
+
+    <color name="tertiary">#FF3D4415</color>
+    <color name="on_tertiary">#FFFFFFFF</color>
+    <color name="tertiary_container">#FF545C2A</color>
+    <color name="on_tertiary_container">#FFCBD495</color>
+    <color name="tertiary_fixed">#FFDFE8A8</color>
+    <color name="tertiary_fixed_dim">#FFC3CC8E</color>
+    <color name="on_tertiary_fixed">#FF191E00</color>
+    <color name="on_tertiary_fixed_variant">#FF434A1A</color>
+
+    <color name="error">#FFBA1A1A</color>
+    <color name="on_error">#FFFFFFFF</color>
+    <color name="error_container">#FFFFDAD6</color>
+    <color name="on_error_container">#FF93000A</color>
+
+    <color name="on_surface">#FF111C2D</color>
+    <color name="on_background">#FF111C2D</color>
+    <color name="on_surface_variant">#FF444650</color>
+    <color name="outline">#FF747781</color>
+    <color name="outline_variant">#FFC4C6D1</color>
+    <color name="border">#FFE2E8F0</color>
+    <color name="border_soft">#FFDCE3F2</color>
+    <color name="muted">#FF64748B</color>
+
+    <!-- Compatibility aliases retained for existing screens -->
+    <color name="libspace_primary">#FF3D568F</color>
+    <color name="libspace_secondary">#FF9FBAF1</color>
+    <color name="libspace_tertiary">#FFEAF3B2</color>
+    <color name="libspace_neutral">#FF1E293B</color>
+    <color name="libspace_background">#FFF9F9FF</color>
+    <color name="libspace_surface">#FFFFFFFF</color>
+    <color name="libspace_text_primary">#FF111C2D</color>
+    <color name="libspace_text_secondary">#FF64748B</color>
+    <color name="libspace_text_on_primary">#FFFFFFFF</color>
+    <color name="libspace_border">#FFE2E8F0</color>
+    <color name="libspace_available">#FFDFE8A8</color>
+    <color name="libspace_ebook">#FFACC7FF</color>
+    <color name="libspace_borrowed">#FFFFF3C7</color>
+    <color name="libspace_borrowed_text">#FF92400E</color>
+
+    <!-- Legacy/specific semantic colors -->
+    <color name="danger_soft">#FFFFDDDA</color>
+    <color name="danger_surface">#FFFCE8E8</color>
+    <color name="danger_text">#FF9A3030</color>
+    <color name="warning_surface">#FFFFF1E6</color>
+    <color name="warning_text">#FF8A4B19</color>
+    <color name="error_dark">#FFB94A48</color>
+    <color name="neutral_gray">#FF777777</color>
+
+    <color name="success_surface">#FFE1F3E8</color>
+    <color name="success_text">#FF267044</color>
+    <color name="warning_soft">#FFFFF1D6</color>
+    <color name="rating">#FFD49A25</color>
+    <color name="muted_legacy">#FF646C80</color>
+    <color name="neutral_surface">#FFF4F6FB</color>
+    <color name="neutral_divider">#FFEEEEEE</color>
+    <color name="danger_surface_strong">#FFFEE2E2</color>
+    <color name="danger_text_strong">#FF991B1B</color>
+    <color name="neutral_border">#FFDDDFE8</color>
+
+    <color name="warning_text_dark">#FF806020</color>
+    <color name="warning_accent">#FFB7791F</color>
+    <color name="rating_gold">#FFE7A900</color>
+    <color name="neutral_medium">#FF666666</color>
+    <color name="neutral_light">#FFCCCCCC</color>
+    <color name="surface_warm">#FFF0E8D5</color>
+    <color name="surface_gray">#FFE7EAF2</color>
+</resources>

@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/surface">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <Button
+                android:id="@+id/btnApplicationBack"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="‹  Kembali"
+                android:textAllCaps="false"
+                android:textColor="@color/primary_container"
+                android:backgroundTint="@color/surface_container_high"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins_bold" />
+
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="52dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="6dp"
+                android:src="@drawable/libspace_logo_stacked"
+                android:scaleType="fitCenter" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Formulir Keanggotaan Member"
+                android:textColor="@color/on_surface"
+                android:textSize="20sp"
+                android:fontFamily="@font/poppins_bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Langkah 1 dari 2 • Pengisian data dan upload berkas identitas"
+                android:textColor="@color/muted"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins_regular" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Nama Lengkap (Sesuai Identitas)"
+                android:textColor="@color/on_surface"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins_bold" />
+
+            <EditText
+                android:id="@+id/etApplicationName"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="5dp"
+                android:background="@color/surface_container_lowest"
+                android:hint="Nama lengkap"
+                android:padding="12dp"
+                android:textSize="12sp"
+                android:fontFamily="@font/poppins_regular" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Alamat Email"
+                android:textColor="@color/on_surface"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins_bold" />
+
+            <EditText
+                android:id="@+id/etApplicationEmail"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="5dp"
+                android:background="@color/surface_container_lowest"
+                android:hint="email@example.com"
+                android:padding="12dp"
+                android:textSize="12sp"
+                android:inputType="textEmailAddress"
+                android:fontFamily="@font/poppins_regular" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Nomor Telepon / WhatsApp"
+                android:textColor="@color/on_surface"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins_bold" />
+
+            <EditText
+                android:id="@+id/etApplicationPhone"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="5dp"
+                android:background="@color/surface_container_lowest"
+                android:hint="08xxxxxxxxxx"
+                android:padding="12dp"
+                android:textSize="12sp"
+                android:inputType="phone"
+                android:fontFamily="@font/poppins_regular" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Alamat Domisili"
+                android:textColor="@color/on_surface"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins_bold" />
+
+            <EditText
+                android:id="@+id/etApplicationAddress"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:layout_marginTop="5dp"
+                android:background="@color/surface_container_lowest"
+                android:hint="Alamat lengkap"
+                android:padding="12dp"
+                android:textSize="12sp"
+                android:gravity="top"
+                android:inputType="textPostalAddress"
+                android:fontFamily="@font/poppins_regular" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Jenis Kartu Identitas"
+                android:textColor="@color/on_surface"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins_bold" />
+
+            <RadioGroup
+                android:id="@+id/rgIdentityType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="4dp">
+
+                <RadioButton
+                    android:id="@+id/rbKtm"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="KTM"
+                    android:textSize="11sp"
+                    android:fontFamily="@font/poppins_regular" />
+
+                <RadioButton
+                    android:id="@+id/rbKtp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:text="KTP"
+                    android:textSize="11sp"
+                    android:fontFamily="@font/poppins_regular" />
+
+                <RadioButton
+                    android:id="@+id/rbPelajar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:text="Pelajar"
+                    android:textSize="11sp"
+                    android:fontFamily="@font/poppins_regular" />
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/tvIdentityNumberLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Nomor Identitas (NIM / NIK)"
+                android:textColor="@color/on_surface"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins_bold" />
+
+            <EditText
+                android:id="@+id/etIdentityNumber"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="5dp"
+                android:background="@color/surface_container_lowest"
+                android:hint="Masukkan nomor identitas"
+                android:padding="12dp"
+                android:textSize="12sp"
+                android:inputType="text"
+                android:fontFamily="@font/poppins_regular" />
+
+            <!-- UPLOAD DOKUMEN IDENTITAS (PRIVATE BUCKET) -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Foto Kartu Identitas (KTM / KTP / Pelajar)"
+                android:textColor="@color/on_surface"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins_bold" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                app:cardBackgroundColor="@color/surface_container_lowest"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/border_soft"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <ImageView
+                        android:id="@+id/ivIdentityPreview"
+                        android:layout_width="match_parent"
+                        android:layout_height="150dp"
+                        android:scaleType="centerCrop"
+                        android:visibility="gone"
+                        android:layout_marginBottom="10dp" />
+
+                    <TextView
+                        android:id="@+id/tvIdentityFileStatus"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Belum ada foto dipilih • Format JPG/PNG/WebP (maks. 5 MB)"
+                        android:textColor="@color/muted"
+                        android:textSize="11sp"
+                        android:fontFamily="@font/poppins_regular" />
+
+                    <Button
+                        android:id="@+id/btnPickIdentity"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="10dp"
+                        android:backgroundTint="@color/surface_container_high"
+                        android:text="Pilih Foto Identitas"
+                        android:textAllCaps="false"
+                        android:textColor="@color/primary_container"
+                        android:textSize="11.5sp"
+                        android:fontFamily="@font/poppins_bold" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <CheckBox
+                android:id="@+id/cbApplicationTerms"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Saya menyatakan data yang diberikan benar dan menyetujui ketentuan keanggotaan LibSpace."
+                android:textSize="11sp"
+                android:textColor="@color/muted"
+                android:fontFamily="@font/poppins_regular" />
+
+            <Button
+                android:id="@+id/btnApplicationNext"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="14dp"
+                android:backgroundTint="@color/primary_container"
+                android:text="Lanjut ke Tinjauan Data"
+                android:textAllCaps="false"
+                android:textColor="@color/surface_container_lowest"
+                android:textSize="12sp"
+                android:fontFamily="@font/poppins_bold" />
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/include_user_bottom_nav" />
+</LinearLayout>

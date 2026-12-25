@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/adminBottomNav"
+    android:layout_width="match_parent"
+    android:layout_height="64dp"
+    android:background="@color/surface_container_lowest"
+    android:orientation="vertical">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/border" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="63dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp">
+
+        <!-- DASHBOARD -->
+        <LinearLayout
+            android:id="@+id/navDashboard"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/navDashboardIcon"
+                android:layout_width="21dp"
+                android:layout_height="21dp"
+                android:contentDescription="Dashboard"
+                android:src="@drawable/ic_admin_dashboard"
+                app:tint="@color/outline" />
+
+            <TextView
+                android:id="@+id/navDashboardLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/poppins_regular"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:text="Dashboard"
+                android:textColor="@color/outline"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+        <!-- KOLEKSI -->
+        <LinearLayout
+            android:id="@+id/navKoleksi"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/navKoleksiIcon"
+                android:layout_width="21dp"
+                android:layout_height="21dp"
+                android:contentDescription="Koleksi"
+                android:src="@drawable/ic_catalog"
+                app:tint="@color/outline" />
+
+            <TextView
+                android:id="@+id/navKoleksiLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/poppins_regular"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:text="Koleksi"
+                android:textColor="@color/outline"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+        <!-- PENGGUNA -->
+        <LinearLayout
+            android:id="@+id/navPengguna"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/navPenggunaIcon"
+                android:layout_width="21dp"
+                android:layout_height="21dp"
+                android:contentDescription="Pengguna"
+                android:src="@drawable/ic_admin_users"
+                app:tint="@color/outline" />
+
+            <TextView
+                android:id="@+id/navPenggunaLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/poppins_regular"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:text="Pengguna"
+                android:textColor="@color/outline"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+        <!-- LAPORAN -->
+        <LinearLayout
+            android:id="@+id/navLaporan"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/navLaporanIcon"
+                android:layout_width="21dp"
+                android:layout_height="21dp"
+                android:contentDescription="Laporan"
+                android:src="@drawable/ic_report"
+                app:tint="@color/outline" />
+
+            <TextView
+                android:id="@+id/navLaporanLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/poppins_regular"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:text="Laporan"
+                android:textColor="@color/outline"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+        <!-- ATURAN -->
+        <LinearLayout
+            android:id="@+id/navPengaturan"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/navPengaturanIcon"
+                android:layout_width="21dp"
+                android:layout_height="21dp"
+                android:contentDescription="Aturan"
+                android:src="@drawable/ic_settings"
+                app:tint="@color/outline" />
+
+            <TextView
+                android:id="@+id/navPengaturanLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/poppins_regular"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:text="Aturan"
+                android:textColor="@color/outline"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

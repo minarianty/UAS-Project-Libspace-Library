@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- INTERNET untuk koneksi Firebase dan layanan online -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LibSpaceLibrary">
+
+        <!-- ====================================== -->
+        <!-- MODUL PENGGUNA: AUTHENTICATION         -->
+        <!-- ====================================== -->
+
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".auth.RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+
+        <!-- ====================================== -->
+        <!-- MODUL PENGGUNA: DASHBOARD              -->
+        <!-- ====================================== -->
+
+        <activity
+            android:name=".user.UserDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".catalog.CatalogActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".detail.BookDetailActivity"
+            android:exported="false" />
+
+
+        <!-- ====================================== -->
+        <!-- MODUL PENGGUNA: MEMBERSHIP             -->
+        <!-- ====================================== -->
+
+        <activity
+            android:name=".membership.MembershipActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".membership.MembershipApplicationActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".membership.MembershipReviewActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".membership.MembershipSubmittedActivity"
+            android:exported="false" />
+
+
+        <!-- ====================================== -->
+        <!-- MODUL PENGGUNA: PEMINJAMAN             -->
+        <!-- ====================================== -->
+
+        <activity
+            android:name=".borrowing.BorrowingActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".borrowing.BorrowDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".borrowing.BorrowHistoryActivity"
+            android:exported="false" />
+
+
+        <!-- ====================================== -->
+        <!-- MODUL PENGGUNA: NOTIFIKASI             -->
+        <!-- ====================================== -->
+
+        <activity
+            android:name=".notification.NotificationsActivity"
+            android:exported="false" />
+
+
+        <!-- ====================================== -->
+        <!-- MODUL PENGGUNA: PROFIL                 -->
+        <!-- ====================================== -->
+
+        <activity
+            android:name=".profile.ProfileActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".profile.FavoritesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".fines.FinesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".reader.EbookReaderActivity"
+            android:exported="false" />
+
+
+        <!-- ====================================== -->
+        <!-- MODUL ADMIN                            -->
+        <!-- ====================================== -->
+
+        <activity
+            android:name=".DashboardAdminActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AdminProfileActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".LaporanAdminActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".BukuFisikActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".EbookActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".KategoriActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PenggunaActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PetugasActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".BlacklistActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PengaturanActivity"
+            android:exported="false" />
+
+
+        <!-- ====================================== -->
+        <!-- MODUL PETUGAS                          -->
+        <!-- ====================================== -->
+
+        <activity
+            android:name=".petugas.PetugasDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".petugas.PetugasProfileActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".petugas.DaftarPengajuanMemberActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".petugas.DetailPembayaranActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".petugas.DetailVerifikasiMemberActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".petugas.LaporanEksporCsvActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".petugas.PengelolaanDendaActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".petugas.PengembalianPerpanjanganActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".petugas.TransaksiPeminjamanActivity"
+            android:exported="false" />
+
+
+        <!-- ====================================== -->
+        <!-- MAIN ACTIVITY TEMPLATE                 -->
+        <!-- ====================================== -->
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+
+        <!-- ====================================== -->
+        <!-- LANDING PAGE / LAUNCHER                -->
+        <!-- ====================================== -->
+
+        <activity
+            android:name=".landing_page"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>

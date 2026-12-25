@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/readerRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/surface">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="14dp"
+        android:background="@color/surface_container_lowest">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReaderBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="←"
+            android:textColor="@color/primary_container"
+            android:textSize="18sp"
+            android:fontFamily="@font/poppins_bold"
+            android:gravity="center"
+            app:backgroundTint="@color/surface_container_high"
+            app:cornerRadius="12dp"
+            app:elevation="0dp" />
+
+        <TextView
+            android:id="@+id/tvReaderTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="10dp"
+            android:gravity="center"
+            android:text="Pembaca E-book"
+            android:textColor="@color/on_surface"
+            android:textSize="14sp"
+            android:fontFamily="@font/poppins_bold"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReaderBookmark"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="☆"
+            android:textColor="@color/primary_container"
+            android:textSize="18sp"
+            android:gravity="center"
+            app:backgroundTint="@color/surface_container_high"
+            app:cornerRadius="12dp"
+            app:elevation="0dp" />
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/border_soft" />
+
+    <!-- STATUS HALAMAN / LOADING -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="8dp"
+        android:background="@color/surface_container_lowest">
+
+        <ProgressBar
+            android:id="@+id/progressPdfLoading"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginEnd="8dp"
+            android:indeterminateTint="@color/primary_container"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tvReaderPage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Memuat E-book dari server..."
+            android:textColor="@color/muted"
+            android:textSize="11.5sp"
+            android:fontFamily="@font/poppins_bold" />
+
+    </LinearLayout>
+
+    <!-- TOMBOL CADANGAN (Hanya muncul jika URL PDF di database belum ada / gagal) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnReaderOpenPdf"
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="8dp"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="Pilih File PDF dari Perangkat"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        android:fontFamily="@font/poppins_bold"
+        android:visibility="gone"
+        app:backgroundTint="@color/primary_container"
+        app:cornerRadius="10dp"
+        app:elevation="0dp" />
+
+    <!-- AREA BACA PDF -->
+    <ScrollView
+        android:id="@+id/readerScroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardPdfContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="1dp"
+                app:strokeColor="@color/border_soft"
+                app:strokeWidth="1dp">
+
+                <ImageView
+                    android:id="@+id/ivPdfPage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="Halaman PDF E-book" />
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:id="@+id/tvReaderContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:gravity="center"
+                android:padding="20dp"
+                android:text="Sedang mengambil file E-book dari database..."
+                android:textColor="@color/muted"
+                android:textSize="13sp"
+                android:lineSpacingExtra="5dp"
+                android:fontFamily="@font/poppins_regular" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/border_soft" />
+
+    <!-- BAR NAVIGASI BAWAH -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="12dp"
+        android:background="@color/surface_container_lowest">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReaderPrevPage"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:paddingHorizontal="6dp"
+            android:text="‹ Prev"
+            android:textAllCaps="false"
+            android:textColor="@color/primary_container"
+            android:textSize="11.5sp"
+            android:fontFamily="@font/poppins_bold"
+            android:maxLines="1"
+            app:backgroundTint="@color/surface_container_high"
+            app:cornerRadius="10dp"
+            app:elevation="0dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReaderNextPage"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:paddingHorizontal="6dp"
+            android:text="Next ›"
+            android:textAllCaps="false"
+            android:textColor="@color/primary_container"
+            android:textSize="11.5sp"
+            android:fontFamily="@font/poppins_bold"
+            android:maxLines="1"
+            app:backgroundTint="@color/surface_container_high"
+            app:cornerRadius="10dp"
+            app:elevation="0dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReaderTheme"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:paddingHorizontal="6dp"
+            android:text="Tema"
+            android:textAllCaps="false"
+            android:textColor="@color/primary_container"
+            android:textSize="11.5sp"
+            android:fontFamily="@font/poppins_bold"
+            android:maxLines="1"
+            app:backgroundTint="@color/surface_container_high"
+            app:cornerRadius="10dp"
+            app:elevation="0dp" />
+
+    </LinearLayout>
+
+</LinearLayout>
